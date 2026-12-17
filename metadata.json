@@ -1,0 +1,6 @@
+{
+  "name": "AvtoLuks — Avtomobil Ijarasi",
+  "description": "Zamonaviy avtomobil ijarasi platformasi: onlayn bron qilish, rang va komplektatsiya tanlash, sevimlilar, savat hamda Admin CRUD boshqaruv paneli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
